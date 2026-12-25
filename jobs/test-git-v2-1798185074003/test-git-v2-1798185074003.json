@@ -1,0 +1,46 @@
+{
+  "JobName": "test-git-v2-1798185074003",
+  "bucketName": "amazon-sagemaker-985539802673-eu-central-1-afb655fwjjeqob",
+  "JobUpdate": {
+    "Command": {
+      "Name": "glueetl",
+      "ScriptLocation": "s3://amazon-sagemaker-985539802673-eu-central-1-afb655fwjjeqob/shared/repos/5rty00fmsragi3/vetl-e2e-test/prod-eu-central-1-985539802673/jobs/test-git-v2-1798185074003/test-git-v2-1798185074003.py",
+      "PythonVersion": "3"
+    },
+    "Role": "arn:aws:iam::985539802673:role/AmazonSageMakerAdminIAMExecutionRoleForTesting",
+    "DefaultArguments": {
+      "--enable-glue-datacatalog": "",
+      "author": "arn:aws:iam::985539802673:role/SageMakerAdminFederatedRole",
+      "--enable-lakeformation-fine-grained-access": "false",
+      "--TempDir": "s3://amazon-sagemaker-985539802673-eu-central-1-afb655fwjjeqob/sys/glue/temp/",
+      "--smus-job-compute": "default.spark",
+      "--enable-metrics": "",
+      "--enable-spark-ui": "true",
+      "--smus-orig-asset": "repos/5rty00fmsragi3/vetl-e2e-test/prod-eu-central-1-985539802673/jobs/test-git-v2-1798185074003/test-git-v2-1798185074003.vetl",
+      "--spark-event-logs-path": "s3://amazon-sagemaker-985539802673-eu-central-1-afb655fwjjeqob/sys/glue/spark/",
+      "--custom-logGroup-prefix": "datazone-afb655fwjjeqob-dev",
+      "--enable-observability-metrics": "false",
+      "--conf": "spark.sql.extensions=org.apache.iceberg.spark.extensions.IcebergSparkSessionExtensions --conf spark.datasource.redshift.community.glue_endpoint=https://glue.eu-central-1.amazonaws.com --conf spark.datasource.redshift.community.data_api_endpoint=https://redshift-data.eu-central-1.amazonaws.com --conf spark.driver.maxResultSize=0 --conf spark.sql.catalog.spark_catalog=org.apache.iceberg.spark.SparkSessionCatalog --conf spark.sql.catalog.spark_catalog.catalog-impl=org.apache.iceberg.aws.glue.GlueCatalog --conf spark.sql.catalog.spark_catalog.glue.id=985539802673 --conf spark.sql.catalog.spark_catalog.glue.account-id=985539802673 --conf spark.sql.catalog.spark_catalog.glue.endpoint=https://glue.eu-central-1.amazonaws.com --conf spark.sql.catalog.spark_catalog.client.region=eu-central-1 --conf spark.sql.catalog.s3tablescatalog_maxdome-e2e-s3tables=org.apache.iceberg.spark.SparkCatalog --conf spark.sql.catalog.s3tablescatalog_maxdome-e2e-s3tables.catalog-impl=org.apache.iceberg.aws.glue.GlueCatalog --conf spark.sql.catalog.s3tablescatalog_maxdome-e2e-s3tables.glue.id=985539802673:s3tablescatalog/maxdome-e2e-s3tables --conf spark.sql.catalog.s3tablescatalog_maxdome-e2e-s3tables.glue.catalog-arn=arn:aws:glue:eu-central-1:985539802673:catalog/s3tablescatalog/maxdome-e2e-s3tables --conf spark.sql.catalog.s3tablescatalog_maxdome-e2e-s3tables.glue.endpoint=https://glue.eu-central-1.amazonaws.com --conf spark.sql.catalog.s3tablescatalog_maxdome-e2e-s3tables.client.region=eu-central-1 --conf spark.sql.catalog.s3tablescatalog_maxdome-e2e-s3tables.warehouse=arn:aws:glue:eu-central-1:985539802673:catalog/s3tablescatalog/maxdome-e2e-s3tables --conf spark.sql.catalog.s3tablescatalog_maxdome-e2e-s3tables.io-impl=org.apache.iceberg.aws.s3.S3FileIO --conf spark.sql.catalog.s3tablescatalog_maxdome-e2e-s3tables.glue.lakeformation-enabled=true --conf spark.sql.catalog.s3tablescatalog_maxdome-e2e-s3tables.glue.account-id=985539802673 --conf spark.extraListeners=io.openlineage.spark.agent.OpenLineageSparkListener --conf spark.openlineage.transport.type=amazon_datazone_api --conf spark.openlineage.transport.domainId=dzd-cwdeo049chuj7v --conf spark.openlineage.columnLineage.datasetLineageEnabled=True --conf spark.openlineage.facets.custom_environment_variables=[AWS_DEFAULT_REGION;GLUE_VERSION;GLUE_COMMAND_CRITERIA;GLUE_PYTHON_VERSION;] --conf spark.glue.accountId=985539802673 --conf spark.glue.JOB_NAME=test-git-v2-1798185074003",
+      "--scaling-profile": "disabled",
+      "--job-language": "python",
+      "--enable-auto-scaling": "true"
+    },
+    "NonOverridableArguments": {},
+    "Timeout": 480,
+    "MaxRetries": 0,
+    "ExecutionProperty": {
+      "MaxConcurrentRuns": 1
+    },
+    "WorkerType": "G.1X",
+    "NumberOfWorkers": 10,
+    "GlueVersion": "6.0",
+    "ExecutionClass": "STANDARD",
+    "JobMode": "VISUAL",
+    "JobRunQueuingEnabled": false,
+    "SourceControlDetails": {
+      "Folder": "5rty00fmsragi3",
+      "Repository": "vetl-e2e-test",
+      "Branch": "prod-eu-central-1-985539802673"
+    }
+  }
+}
